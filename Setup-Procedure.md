@@ -1,9 +1,10 @@
  # 1. Install the latest Linux distribution named UBUNTU on your computer  
-(select LTS (= Long Term Support))  
+_(select LTS (= Long Term Support))_  
+  
 Download:			https://ubuntu.com/  
 Official installation guide: 	https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview  
 
-Furthermore see my personal installation guide (see Guides)  
+Furthermore see my personal installation guide (see "Guides")  
 
 # 2. Install ROS:  
 _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
@@ -30,10 +31,10 @@ gedit .bashrc
 	
 
 # 3. Create a catkin workspace:  
-	Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
-	  
-	1. Go to "3. Create a ROS Workspace" and proceed with catkin  
-	2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
+Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
+    
+1. Go to "3. Create a ROS Workspace" and proceed with catkin  
+2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
 ```console
 Installing on Ubuntu with apt-get  
 ```
