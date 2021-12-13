@@ -3,7 +3,7 @@
 	Download:			https://ubuntu.com/
 	Official installation guide: 	https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview
 	
-	Furthermore see my personal installation guide (see "Guides")
+	Furthermore see my personal installation guide (see Guides)
 
 # 2. Install ROS:
 	_Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
