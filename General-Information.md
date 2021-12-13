@@ -13,7 +13,7 @@ Prof. Christian Pfitzner
 Nico Neehoff
 
 ### GPS Navigation to Goal:
-Jonas Rosenberger
+Jonas Rosenberger jor6730@thi.de
 
 ### GPS Filtering:
 Elias Hufnagl
@@ -25,7 +25,7 @@ Liliana Contreras
 Erwan Ndjongang
 
 ### Motor Drivers & Sensing:
-Roman Schmidt
+Roman Schmidt ros09784@thi.de
 
 
 
