@@ -56,7 +56,6 @@ _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We reco
 
 # 4. Install these external depended packages:
 	## As source (= installation to catkin workspace as source code):
-	  * [`ds4_driver`](https://github.com/naoki-mizuno/ds4_driver) and 
 	  * [`ds4_drv`](https://github.com/naoki-mizuno/ds4_drv) to use a PlayStation 4 Controller connected to PC via Bluetooth 
 	  * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation. 
 	  * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!
