@@ -15,8 +15,8 @@
 		echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 		source ~/.bashrc
 	   as described. 
-_	Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing_
-	   	_gedit .bashrc_
+	_Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing_
+	   	gedit .bashrc
 	4.  1.6.: Done so far
 	
 
