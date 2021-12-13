@@ -146,15 +146,10 @@ open Terminal and type:
 ```console
 roslaunch robothix_x1_base full_bringup.launch  
 ```
-  
 You can now operate the robot manually via Controller (see "Gamepad_Assignment").  
   
-  For automatic navigation reliant on GPS, make sure the GPS sensor receives a propper signal (-> usually only works outside)
-
-_**WARNING:  
-The Robot Operator (= person holding the controller) takes resposility for the Robot at any given moment! **_
-**An Obstacle detection is NOT implemented. To avoid casualties, the operator needs to take control via controller to overrule the autonavigation temporarily.**_  
   
+For automatic navigation reliant on GPS, make sure the GPS sensor receives a propper signal (-> usually only works outside)  
 To start the GPS autonavigation, open a new Terminal and type  
 ```console
 rosrun robothix_x1_navigation gotogoalGPS  
@@ -162,6 +157,10 @@ rosrun robothix_x1_navigation gotogoalGPS
 Select, if you prefer to work with a north-aligned x/y coordinate system (y = North, x = East), or pure GNNS coordinate entry, and enter your target.  
   
 To stop programs, type **( Ctrl + C) ** in terminal.  
+  
+_**WARNING:  
+The Robot Operator (= person holding the controller) takes resposility for the Robot at any given moment!  
+An Obstacle detection is NOT implemented. To avoid casualties, the operator needs to take control via controller to overrule the autonavigation temporarily.**_
 	
 # Done. Take care and have fun!
 	
