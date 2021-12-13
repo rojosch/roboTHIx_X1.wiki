@@ -1,11 +1,12 @@
-1. Install the latest Linux distribution named UBUNTU on your computer (select LTS (= Long Term Support))
+ # 1. Install the latest Linux distribution named UBUNTU on your computer
+(select LTS (= Long Term Support))
 	Download:			https://ubuntu.com/
 	Official installation guide: 	https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview
 	
 	Furthermore see my personal installation guide (see "Guides")
 
-3. Install ROS:
-	Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version.
+# 2. Install ROS:
+	_Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
 	
 	1. Open Terminal (Ctrl + Alt + T):
 	2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu
@@ -14,12 +15,12 @@
 		echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 		source ~/.bashrc
 	   as described. 
-	Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing
-	   	gedit .bashrc
-	4.  1.6. : Done so far
+_	Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing_
+	   	_gedit .bashrc_
+	4.  1.6.: Done so far
 	
 
-4. Create a catkin workspace:
+# 3. Create a catkin workspace:
 	Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 	
 	1. Go to "3. Create a ROS Workspace" and proceed with catkin
@@ -48,24 +49,25 @@
 	3. Make sure you are in home directory. Open your .bashrc by typing
 		gedit .bashrc	
 	   Add a new line to the end of your .bashrc
+```console
 		$ source ~/catkin_ws/devel/setup.bash
 	   and save and exit
 
 
-5. Install these external depended packages:
-	# As source (= installation to catkin workspace as source code):
+# 4. Install these external depended packages:
+	## As source (= installation to catkin workspace as source code):
 	  * [`ds4_driver`](https://github.com/naoki-mizuno/ds4_driver) and 
 	  * [`ds4_drv`](https://github.com/naoki-mizuno/ds4_drv) to use a PlayStation 4 Controller connected to PC via Bluetooth 
 	  * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation. 
 	  * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!
 	  * [`hector_slam`](http://wiki.ros.org/hector_slam)  
 	  
-	# As binaries (as precompiled code to system folder):
+	## As binaries (as precompiled code to system folder):
 	  * ['twist_mux']() by sudo apt-get install ros-noetic-twist-mux. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output
 	  * ['rosserial_arduino']() by sudo apt-get install ros-noetic-rosserial. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector
 	  * [`ublox`]() by sudo apt-get install ros-noetic-twist-mux. U-Blox GNNS IMU sensor
 
-	# Installation
+	## Installation
 	Pull/Fork the Project Repositories:
 	Link to Git Repository:		https://github.com/rojosch/roboTHIx_X1	TBD
 	
@@ -94,7 +96,7 @@
 	$ source ~/catkin_ws/devel/setup.bash 
 	```
 
-	# Replace Phidgets Files
+	## Replace Phidgets Files
 	To replace the original phidgets_drivers sub-package with the [modded](https://github.com/roboTHIx/thi_modded_phidgets_drivers) one
 	```console
 	$ git clone https://github.com/roboTHIx/thi_modded_phidgets_drivers
@@ -109,7 +111,7 @@
 	$ catkin build
 	```
 
-6. Operate the Robot:
+# 5. Operate the Robot:
 	to take the Robot into service, first
 		- connect all USB cables to your laptop (aka Robot PC). If using an USB Hub, check that it is switched on.
 		- connect DS4-Controller to your laptop (aka Robot PC) via Bluetooth 
@@ -135,4 +137,4 @@
 	
 	Take care and have fun!
 	
-done.
+# Done.
