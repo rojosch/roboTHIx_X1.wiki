@@ -26,45 +26,54 @@ _Note: This script will now be so-called "sourced" everytime a new terminal/shel
 gedit .bashrc  
 ```
   
-4.  1.6.: Done so far  
+4.  after finishing step 1.6.: Done so far  
 	
 
-# 3. Create a catkin workspace:
-	Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
-	
-	1. Go to "3. Create a ROS Workspace" and proceed with catkin
-	2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:
-		
-		Installing on Ubuntu with apt-get
-
-		First you must have the ROS repositories which contain the .deb for catkin_tools:
-		Type
-			$ sudo sh \
-			    -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \
-				> /etc/apt/sources.list.d/ros-latest.list'
-			$ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
-
-		Once you have added that repository, run these commands to install catkin_tools:
-		Type
-			$ sudo apt-get update
-			$ sudo apt-get install python3-catkin-tools
-
-		
-		Instead of "catkin_make", you can now use 
-			catkin build 
-		to compile and build your workspace.
-	
-	
-	3. Make sure you are in home directory. Open your .bashrc by typing
-		gedit .bashrc	
-	   Add a new line to the end of your .bashrc
+# 3. Create a catkin workspace:  
+	Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
+	  
+	1. Go to "3. Create a ROS Workspace" and proceed with catkin  
+	2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
 ```console
-		$ source ~/catkin_ws/devel/setup.bash
-	   and save and exit
+Installing on Ubuntu with apt-get  
+```
+  
+First you must have the ROS repositories which contain the .deb for catkin_tools. Type
 
+```console
+$ sudo sh \  
+-c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \  
+> /etc/apt/sources.list.d/ros-latest.list'  
+$ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -  
+```		
 
-# 4. Install these external depended packages:
-	## As source (= installation to catkin workspace as source code):
+Once you have added that repository, run these commands to install catkin_tools:  
+Type  
+```console
+sudo apt-get update  
+sudo apt-get install python3-catkin-tools  
+```
+Instead of "catkin_make", you can now use  
+```console
+catkin build  
+```
+to compile and build your workspace.  
+  
+  
+3. Make sure you are in home directory. Open your .bashrc by typing  
+```console
+gedit .bashrc  
+```
+  
+Add a new line to the end of your .bashrc  
+```console
+$ source ~/catkin_ws/devel/setup.bash  
+```
+and save and exit  
+  
+  
+# 4. Install these external depended packages:  
+	## As source (= installation to catkin workspace as source code):  
 	  * [`ds4_drv`](https://github.com/naoki-mizuno/ds4_drv) to use a PlayStation 4 Controller connected to PC via Bluetooth 
 	  * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation. 
 	  * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!
