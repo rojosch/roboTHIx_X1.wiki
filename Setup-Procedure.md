@@ -29,9 +29,10 @@ _Note: This script will now be so-called "sourced" everytime a new terminal/shel
 gedit .bashrc  
 ```
   
-### 4.  after finishing step 1.6.: Done so far  
-	
-
+### 4.  after 1.6.: Done so far  
+  
+  
+  
 # 3. Create a catkin workspace:  
 Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
     
@@ -56,11 +57,7 @@ Type
 sudo apt-get update  
 sudo apt-get install python3-catkin-tools  
 ```
-Instead of "catkin_make", you can now use  
-```console
-catkin build  
-```
-to compile and build your workspace.  
+Instead of "catkin_make", you can now use `catkin build` to compile and build your workspace.  
   
   
 ### 3. Make sure you are in home directory. Open your .bashrc by typing  
@@ -83,9 +80,9 @@ and save and exit
 * [`hector_slam`](http://wiki.ros.org/hector_slam)   
   
 ## As binaries (as precompiled code to system folder):  
-* ['twist_mux']() by sudo apt-get install ros-noetic-twist-mux. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output  
-* ['rosserial_arduino']() by sudo apt-get install ros-noetic-rosserial. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector  
-* [`ublox`]() by sudo apt-get install ros-noetic-twist-mux. U-Blox GNNS IMU sensor  
+* ['twist_mux'] by `sudo apt-get install ros-noetic-twist-mux`. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output  
+* ['rosserial_arduino'] by s`udo apt-get install ros-noetic-rosserial`. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector  
+* ['ublox'] by `sudo apt-get install ros-noetic-twist-mux`. U-Blox GNNS IMU sensor  
   
 ## Installation  
 Pull/Fork the Project Repositories:  
@@ -155,13 +152,15 @@ To start the GPS autonavigation, open a new Terminal and type
 rosrun robothix_x1_navigation gotogoalGPS  
 ```
 Select, if you prefer to work with a north-aligned x/y coordinate system (y = North, x = East), or pure GNNS coordinate entry, and enter your target.  
-  
 To stop programs, type **( Ctrl + C) ** in terminal.  
+  
   
 _**WARNING:  
 The Robot Operator (= person holding the controller) takes resposility for the Robot at any given moment!  
-An Obstacle detection is NOT implemented. To avoid casualties, the operator needs to take control via controller to overrule the autonavigation temporarily.**_
-	
+An obstacle detection is NOT implemented. To avoid casualties, the operator needs to take control via controller to overrule the autonavigation temporarily.**_
+  
+  
+
 # Done. Take care and have fun!
 	
 
