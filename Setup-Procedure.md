@@ -9,11 +9,11 @@ Furthermore see my personal installation guide (see "Guides")
 # 2. Install ROS:  
 _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
   
-1. Open Terminal (Ctrl + Alt + T):  
-2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu  
+## 1. Open Terminal (Ctrl + Alt + T):  
+## 2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu  
 _Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)_  
   
-3. Under "1.5. Environment Setup", select "Bash", and type 
+## 3. Under "1.5. Environment Setup", select "Bash", and type 
 
 ```console
 echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc  
@@ -27,14 +27,14 @@ _Note: This script will now be so-called "sourced" everytime a new terminal/shel
 gedit .bashrc  
 ```
   
-4.  after finishing step 1.6.: Done so far  
+## 4.  after finishing step 1.6.: Done so far  
 	
 
 # 3. Create a catkin workspace:  
 Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
     
-1. Go to "3. Create a ROS Workspace" and proceed with catkin  
-2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
+## 1. Go to "3. Create a ROS Workspace" and proceed with catkin  
+## 2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
 ```console
 Installing on Ubuntu with apt-get  
 ```
@@ -61,7 +61,7 @@ catkin build
 to compile and build your workspace.  
   
   
-3. Make sure you are in home directory. Open your .bashrc by typing  
+## 3. Make sure you are in home directory. Open your .bashrc by typing  
 ```console
 gedit .bashrc  
 ```
@@ -74,33 +74,34 @@ and save and exit
   
   
 # 4. Install these external depended packages:  
-	## As source (= installation to catkin workspace as source code):  
-	  * [`ds4_drv`](https://github.com/naoki-mizuno/ds4_drv) to use a PlayStation 4 Controller connected to PC via Bluetooth 
-	  * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation. 
-	  * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!
-	  * [`hector_slam`](http://wiki.ros.org/hector_slam)  
-	  
-	## As binaries (as precompiled code to system folder):
-	  * ['twist_mux']() by sudo apt-get install ros-noetic-twist-mux. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output
-	  * ['rosserial_arduino']() by sudo apt-get install ros-noetic-rosserial. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector
-	  * [`ublox`]() by sudo apt-get install ros-noetic-twist-mux. U-Blox GNNS IMU sensor
-
-	## Installation
-	Pull/Fork the Project Repositories:
-	Link to Git Repository:		https://github.com/rojosch/roboTHIx_X1	TBD
-	
-	To download the repository, type:
-		```console
-		$ cd ~/catkin_ws/src
-		$ git clone https://github.com/rojosch/roboTHIx_X1.git
-		```
-	You will now find the files in your src directory
-	
-	Note: We recommend to use GIT for working with code as a team. Therefore it is necessary to get familiar with the capabilities of GIT:
-		More Information: 	https://github.com
-	
-		
-	To download and install the robot localization package with our changes:
+## As source (= installation to catkin workspace as source code):  
+* [`ds4_drv`](https://github.com/naoki-mizuno/ds4_drv) to use a PlayStation 4 Controller connected to PC via Bluetooth  
+* [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation.  
+* [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!  
+* [`hector_slam`](http://wiki.ros.org/hector_slam)   
+  
+## As binaries (as precompiled code to system folder):  
+* ['twist_mux']() by sudo apt-get install ros-noetic-twist-mux. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output  
+* ['rosserial_arduino']() by sudo apt-get install ros-noetic-rosserial. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector  
+* [`ublox`]() by sudo apt-get install ros-noetic-twist-mux. U-Blox GNNS IMU sensor  
+  
+## Installation  
+Pull/Fork the Project Repositories:  
+Link to Git Repository:		https://github.com/rojosch/roboTHIx_X1  
+  
+To download the repository, type:  
+```console
+$ cd ~/catkin_ws/src  
+$ git clone https://github.com/rojosch/roboTHIx_X1.git  
+```
+  
+You will now find the files in your **src** directory  
+  
+_Note: We recommend to use GIT for working with code as a team. Therefore it is necessary to get familiar with the capabilities of GIT:_  
+_                        More Information: 	https://github.com_  
+  
+  
+To download and install the robot localization package with our changes:  
 	```console
 	$ cd ~/catkin_ws/src
 	$ git clone https://github.com/MDkontroller/robot_localization.git
