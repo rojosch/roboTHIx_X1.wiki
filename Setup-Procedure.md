@@ -36,7 +36,8 @@ gedit .bashrc
 Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
     
 ### 1. Go to "3. Create a ROS Workspace" and proceed with catkin  
-### 2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
+### 2. Set up an extended toolset for catkin workspace  
+It allows easier handling and outputs more precise error messages.  
   
 Installing on Ubuntu with apt-get  
   
@@ -99,62 +100,69 @@ $ git clone https://github.com/rojosch/roboTHIx_X1.git
 You will now find the files in your **src** directory  
   
 _Note: We recommend to use GIT for working with code as a team. Therefore it is necessary to get familiar with the capabilities of GIT:_  
-_                        More Information: 	https://github.com_  
+_More Information: 	https://github.com_  
   
   
 To download and install the robot localization package with our changes:  
-	```console
-	$ cd ~/catkin_ws/src
-	$ git clone https://github.com/MDkontroller/robot_localization.git
-	```
-	
-	Compile and source the package
-	```console
-	$ cd ~/catkin_ws
-	$ catkin build
-	$ source /opt/ros/noetic/setup.bash
-	$ source ~/catkin_ws/devel/setup.bash 
-	```
+```console
+$ cd ~/catkin_ws/src  
+$ git clone https://github.com/MDkontroller/robot_localization.git  
+```
+  
+Compile and source the package  
+```console  
+$ cd ~/catkin_ws  
+$ catkin build  
+$ source /opt/ros/noetic/setup.bash  
+$ source ~/catkin_ws/devel/setup.bash  
+```
+  
+## Replace Phidgets Files  
+To replace the original phidgets_drivers sub-package with the [modded](https://github.com/roboTHIx/thi_modded_phidgets_drivers) one
+```console
+$ git clone https://github.com/roboTHIx/thi_modded_phidgets_drivers  
+$ cd thi_modded_phidgets_drivers  
+$ chmod +x replace_phidgets_files.sh  
+$ ./replace_phidgets_files.sh  
+```
 
-	## Replace Phidgets Files
-	To replace the original phidgets_drivers sub-package with the [modded](https://github.com/roboTHIx/thi_modded_phidgets_drivers) one
-	```console
-	$ git clone https://github.com/roboTHIx/thi_modded_phidgets_drivers
-	$ cd thi_modded_phidgets_drivers
-	$ chmod +x replace_phidgets_files.sh
-	$ ./replace_phidgets_files.sh
-	```
-	After this, you will be asked if you really want to replace the original phidgets_drivers files. If you answer with "Y" or "y", the files in the ~/catkin_ws/src/phidgets_drivers folder will be replaced.
-	Build your workspace again
-	```console
-	$ cd ~/catkin_ws
-	$ catkin build
-	```
-
+After that, you will be asked if you really want to replace the original phidgets_drivers files. If you answer with "Y" or "y", the files in the ~/catkin_ws/src/phidgets_drivers folder will be replaced.
+Build your workspace again  
+```console
+$ cd ~/catkin_ws  
+$ catkin build  
+```
+  
 # 5. Operate the Robot:
-	to take the Robot into service, first
-		- connect all USB cables to your laptop (aka Robot PC). If using an USB Hub, check that it is switched on.
-		- connect DS4-Controller to your laptop (aka Robot PC) via Bluetooth 
-		- connect the LAN cable to your laptop
-		- turn on the Robot mains
-		- wait for the Router to start up
-		- Set Emergency Switch to NOT ENGAGED
+to take the Robot into service, first  
+> - connect all USB cables to your laptop (aka Robot PC). If using an USB Hub, check that it is switched on.  
+> - connect DS4-Controller to your laptop (aka Robot PC) via Bluetooth  
+> - connect the LAN cable to your laptop  
+> - turn on the Robot mains  
+> - wait for the Router to start up  
+> - Set Emergency Switch to NOT ENGAGED  
+  
+open Terminal and type:  
+```console
+roslaunch robothix_x1_base full_bringup.launch  
+```
+  
+You can now operate the robot manually via Controller (see "Gamepad_Assignment").  
+  
+  For automatic navigation reliant on GPS, make sure the GPS sensor receives a propper signal (-> usually only works outside)
+
+_**WARNING:  
+The Robot Operator (= person holding the controller) takes resposility for the Robot at any given moment! **_
+**An Obstacle detection is NOT implemented. To avoid casualties, the operator needs to take control via controller to overrule the autonavigation temporarily.**_  
+  
+To start the GPS autonavigation, open a new Terminal and type  
+```console
+rosrun robothix_x1_navigation gotogoalGPS  
+```
+Select, if you prefer to work with a north-aligned x/y coordinate system (y = North, x = East), or pure GNNS coordinate entry, and enter your target.  
+  
+To stop programs, type **( Ctrl + C) ** in terminal.  
 	
-	open Terminal and type:
-		roslaunch robothix_x1_base full_bringup.launch
+# Done. Take care and have fun!
 	
-	You can now operate the robot manually via Controller (see "Gamepad_Assignment").
-	
-	For automatic navigation reliant on GPS, make sure the GPS sensor receives a propper signal (-> usually only works outside)
-	WARNING: 	The Robot Operator (= person holding the controller) takes resposility for the Robot at any given moment! 
-			An Obstacle detection is NOT implemented. To avoid casualties, the opertor needs to take control via controller to overrule the autonavigation temporarily. 
-	
-	To start the GPS autonavigation, open a new Terminal and type 
-		rosrun robothix_x1_navigation gotogoalGPS
-	Select, if you prefer to work with a north-aligned x/y coordinate system (y = North, x = East), or pure GNNS coordinate entry, and enter your target.
-	
-	To stop programs, type ( Ctrl + C) in terminal.
-	
-	Take care and have fun!
-	
-# Done.
+
