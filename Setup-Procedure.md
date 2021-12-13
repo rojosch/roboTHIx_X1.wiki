@@ -6,9 +6,9 @@ Official installation guide: 	https://ubuntu.com/tutorials/install-ubuntu-deskto
 Furthermore see my personal installation guide (see Guides)
 
 # 2. Install ROS:
-	_Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
-	
-	1. Open Terminal (Ctrl + Alt + T):
+_Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
+
+1. Open Terminal (Ctrl + Alt + T):
 	2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu
 	Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)
 	3. Under "1.5. Environment Setup", select "Bash", and type 
