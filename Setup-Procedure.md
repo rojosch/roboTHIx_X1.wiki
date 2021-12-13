@@ -9,13 +9,18 @@ Furthermore see my personal installation guide (see Guides)
 _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
 
 1. Open Terminal (Ctrl + Alt + T):
-	2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu
-	Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)
-	3. Under "1.5. Environment Setup", select "Bash", and type 
-		echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
-		source ~/.bashrc
-	   as described. 
-	_Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing_
+2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu
+_Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)_
+3. Under "1.5. Environment Setup", select "Bash", and type 
+
+'''console
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+'''
+
+as described. 
+
+_Note: This script will now be so-called "sourced" everytime a new terminal/shell is launched. Your change will be added at the bottom of that script. You can take a look at it by typing_
 	   	gedit .bashrc
 	4.  1.6.: Done so far
 	
