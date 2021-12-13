@@ -9,11 +9,13 @@ Furthermore see my personal installation guide (see "Guides")
 # 2. Install ROS:  
 _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We recommend to use this version._
   
-## 1. Open Terminal (Ctrl + Alt + T):  
-## 2. Follow the official Installation Guide (1.1. to 1.6.):	http://wiki.ros.org/noetic/Installation/Ubuntu  
+### 1. Open Terminal: 
+press **(Ctrl + Alt + T)**  
+### 2. Follow the official Installation Guide (1.1. to 1.6.):  
+http://wiki.ros.org/noetic/Installation/Ubuntu  
 _Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)_  
   
-## 3. Under "1.5. Environment Setup", select "Bash", and type 
+### 3. Under "1.5. Environment Setup" select "Bash" and type 
 
 ```console
 echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc  
@@ -27,19 +29,18 @@ _Note: This script will now be so-called "sourced" everytime a new terminal/shel
 gedit .bashrc  
 ```
   
-## 4.  after finishing step 1.6.: Done so far  
+### 4.  after finishing step 1.6.: Done so far  
 	
 
 # 3. Create a catkin workspace:  
 Official Guide: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment  
     
-## 1. Go to "3. Create a ROS Workspace" and proceed with catkin  
-## 2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
-```console
-Installing on Ubuntu with apt-get  
-```
+### 1. Go to "3. Create a ROS Workspace" and proceed with catkin  
+### 2. When finished, set up an extended toolset for catkin, which allows easier handling and outputs more precise error messages:  
   
-First you must have the ROS repositories which contain the .deb for catkin_tools. Type
+Installing on Ubuntu with apt-get  
+  
+First you must have the ROS repositories which contain the .deb for catkin_tools. Type  
 
 ```console
 $ sudo sh \  
@@ -61,7 +62,7 @@ catkin build
 to compile and build your workspace.  
   
   
-## 3. Make sure you are in home directory. Open your .bashrc by typing  
+### 3. Make sure you are in home directory. Open your .bashrc by typing  
 ```console
 gedit .bashrc  
 ```
