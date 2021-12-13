@@ -1,5 +1,3 @@
-SETUP PROCEDURE
-
 1. Install the latest Linux distribution named UBUNTU on your computer (select LTS (= Long Term Support))
 	Download:			https://ubuntu.com/
 	Official installation guide: 	https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview
