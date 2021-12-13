@@ -13,10 +13,10 @@ _Note: To the day of this edit, the latest Version of ROS 1 is "noetic". We reco
 _Note: We recommend you to install the "Desktop-Full Installation" (It also includes handy tutorial elements to get familiar with ROS)_
 3. Under "1.5. Environment Setup", select "Bash", and type 
 
-'''console
+```console
 echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
-'''
+```
 
 as described. 
 
