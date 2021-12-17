@@ -9,23 +9,32 @@ based on roboTHIx project
 ## Responsible/Client: 
 Prof. Christian Pfitzner
 
+
 ## Project Lead: 
 Nico Neehoff
+nin9377@thi.de
+
 
 ### GPS Navigation to Goal:
-Jonas Rosenberger jor6730@thi.de
+Jonas Rosenberger
+jor6730@thi.de
+
 
 ### GPS Filtering:
-Elias Hufnagl
-Nicolas TBD
-Ezequiel Schwarzböck
+Elias Hufnagel		
+elh7447@thi.de
+
+Ezequiel Schwarzböck	
+ezs1875@thi.de
 
 ### LED Arduino Control:
-Liliana Contreras
-Erwan Ndjongang
+Liliana Contreras 
+lic4786@thi.de
+
+Erwan Ndjongang  	
+ern3509@thi.de
+
 
 ### Motor Drivers & Sensing:
-Roman Schmidt ros09784@thi.de
-
-
-
+Roman Schmidt 		
+ros0784@thi.de
