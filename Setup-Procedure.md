@@ -78,11 +78,11 @@ and save and exit
 * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation.  
 * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!  
 * [`hector_slam`](http://wiki.ros.org/hector_slam)   
+* ['ublox'] U-Blox GNNS IMU sensor
   
 ## As binaries (as precompiled code to system folder):  
 * ['twist_mux'] by `sudo apt-get install ros-noetic-twist-mux`. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output  
-* ['rosserial_arduino'] by s`udo apt-get install ros-noetic-rosserial`. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector  
-* ['ublox'] by `sudo apt-get install ros-noetic-twist-mux`. U-Blox GNNS IMU sensor  
+* ['rosserial_arduino'] by s`udo apt-get install ros-noetic-rosserial`. ROSserial interface nodes, e.g. for interfacing an Arduino to control the LED stripes as well as interfacing the Geiger-Detector    
   
 ## Installation  
 Pull/Fork the Project Repositories:  
@@ -122,8 +122,23 @@ $ cd thi_modded_phidgets_drivers
 $ chmod +x replace_phidgets_files.sh  
 $ ./replace_phidgets_files.sh  
 ```
-
+  
 After that, you will be asked if you really want to replace the original phidgets_drivers files. If you answer with "Y" or "y", the files in the ~/catkin_ws/src/phidgets_drivers folder will be replaced.
+  
+
+  
+  
+  
+
+### TBD replace Phidget spatial Config files
+
+### TBD replace UBLOX GNSS Config files
+  
+  
+  
+  
+
+
 Build your workspace again  
 ```console
 $ cd ~/catkin_ws  
