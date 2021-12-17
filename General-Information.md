@@ -27,6 +27,10 @@ elh7447@thi.de
 Ezequiel Schwarzböck	
 ezs1875@thi.de
 
+Nicolas Sarmiento
+nis@3770@thi.de
+
+
 ### LED Arduino Control:
 Liliana Contreras 
 lic4786@thi.de
@@ -38,3 +42,4 @@ ern3509@thi.de
 ### Motor Drivers & Sensing:
 Roman Schmidt 		
 ros0784@thi.de
+
