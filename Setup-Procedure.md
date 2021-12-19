@@ -78,7 +78,11 @@ and save and exit
 * [`phidgets_drivers`](https://github.com/ros-drivers/phidgets_drivers/tree/noetic) to use the Phidget motor drivers (and other sensors in the future). When you build your workspace, in the first run it's normal that build errors will be displayed. Just source your ROS folders and build it again. The original phidgets_drivers package has been modified. How you replace the sub-folder **phidgets_drivers** with the **phidgets_drivers** folder from this package will be explained in a later step of this explanation.  
 * [`sick_safetyscanner`](http://wiki.ros.org/sick_safetyscanners) to use the Sick nanoScan 3 in the front of the robot. Please install from source, not from binaries!  
 * [`hector_slam`](http://wiki.ros.org/hector_slam)   
-* ['ublox'] U-Blox GNNS IMU sensor
+* [`ublox`](https://github.com/MDkontroller/ublox.git) U-Blox GNNS+IMU sensor.this is a forked Repository containing an optimized configuration file.
+
+* [`robot_localization_package`]( https://github.com/cra-ros-pkg/robot_localization) forked package tested in order to reach a sensor data fusion, however with a non functional fusion quite yet.
+more about configuration within the package .
+still in development, commimg soon!
   
 ## As binaries (as precompiled code to system folder):  
 * ['twist_mux'] by `sudo apt-get install ros-noetic-twist-mux`. Multiplexes and prioritizes multiple sources of **cmd_vel** to one output  
@@ -103,7 +107,7 @@ _More Information: 	https://github.com_
 To download and install the robot localization package with our changes:  
 ```console
 $ cd ~/catkin_ws/src  
-$ git clone https://github.com/MDkontroller/robot_localization.git  
+$ git clone https://github.com/MDkontroller/robot_localization.git 
 ```
   
 Compile and source the package  
@@ -113,6 +117,8 @@ $ catkin build
 $ source /opt/ros/noetic/setup.bash  
 $ source ~/catkin_ws/devel/setup.bash  
 ```
+this package has been tested in order to reach a sensor data fusion, however with a non functional fusion quite yet. 
+still in development, commimg soon!
   
 ## Replace Phidgets Files  
 To replace the original phidgets_drivers sub-package with the [modded](https://github.com/roboTHIx/thi_modded_phidgets_drivers) one
@@ -126,18 +132,22 @@ $ ./replace_phidgets_files.sh
 After that, you will be asked if you really want to replace the original phidgets_drivers files. If you answer with "Y" or "y", the files in the ~/catkin_ws/src/phidgets_drivers folder will be replaced.
   
 
-  
-  
-  
+### replace Phidget spatial Config files
 
-### TBD replace Phidget spatial Config files
+navigate to the path and *uncomment* the neccesary configuration parameters accordinng to your needs.
+after testing best was to uncomment all the params and set a frequency around 4ms.
 
-### TBD replace UBLOX GNSS Config files
-  
-  
-  
-  
+```console
+$ cd ~/catkin_ws/src/phidgets_drivers/phidgets_spatial/launch
+$ nano spatial.launch
+´´´
 
+### ublox Chipset Configuration
+
+Our Navilock device is backed by ublox-NEO-M8U GNSS chip set.
+within the package you will find the File NEO-M8U.yaml in the config file, there you can change config according to this paper: https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_UBX-13003221.pdf
+
+the optimized config is wrapped thanks to this: https://github.com/MrBanannaMan/NEO-M8U-Configuration-Files
 
 Build your workspace again  
 ```console
