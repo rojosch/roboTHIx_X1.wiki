@@ -150,6 +150,11 @@ within the package you will find the File NEO-M8U.yaml in the config file, there
 
 The optimized config is wrapped thanks to this: https://github.com/MrBanannaMan/NEO-M8U-Configuration-Files
 
+Install also the neccesary driver for ublox serial communication
+```cosole 
+$ sudo apt install ros-noetic-rtcm-msgs
+```
+
 Build your workspace again  
 ```console
 $ cd ~/catkin_ws  
