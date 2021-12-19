@@ -134,8 +134,9 @@ After that, you will be asked if you really want to replace the original phidget
 
 ### replace Phidget spatial Config files
 
-navigate to the path and **uncomment** the neccesary configuration parameters accordinng to your needs.
-after testing best was to uncomment all the params and set a frequency around 4ms.
+Navigate to the path and **uncomment** the neccesary configuration parameters accordinng to your needs.
+after our testing best was to uncomment all the params and set a frequency around 4ms.
+further details about parameter/calibration configuration can be found in README.md under /phidgets_spatial file.
 
 ```console
 $ cd ~/catkin_ws/src/phidgets_drivers/phidgets_spatial/launch
@@ -147,7 +148,7 @@ $ nano spatial.launch
 Our Navilock device is backed by ublox-NEO-M8U GNSS chip set.
 within the package you will find the File NEO-M8U.yaml in the config file, there you can change config according to this paper: https://www.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_UBX-13003221.pdf
 
-the optimized config is wrapped thanks to this: https://github.com/MrBanannaMan/NEO-M8U-Configuration-Files
+The optimized config is wrapped thanks to this: https://github.com/MrBanannaMan/NEO-M8U-Configuration-Files
 
 Build your workspace again  
 ```console
