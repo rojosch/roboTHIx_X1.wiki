@@ -134,13 +134,13 @@ After that, you will be asked if you really want to replace the original phidget
 
 ### replace Phidget spatial Config files
 
-navigate to the path and *uncomment* the neccesary configuration parameters accordinng to your needs.
+navigate to the path and **uncomment** the neccesary configuration parameters accordinng to your needs.
 after testing best was to uncomment all the params and set a frequency around 4ms.
 
 ```console
 $ cd ~/catkin_ws/src/phidgets_drivers/phidgets_spatial/launch
 $ nano spatial.launch
-´´´
+```
 
 ### ublox Chipset Configuration
 
